@@ -1,0 +1,40 @@
+{
+  "manifest_version": 2,
+  "name": "TrailFox",
+  "version": "0.1.8",
+  "description": "A clean, day-by-day Firefox history sidebar with live updates, search and locally cached favicons.",
+  "author": "Andrea Pettirossi",
+  "homepage_url": "https://andreapettirossi.com",
+  "permissions": [
+    "history",
+    "tabs",
+    "clipboardWrite",
+    "topSites",
+    "storage"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "trailfox@andreapettirossi.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "sidebar_action": {
+    "default_title": "TrailFox",
+    "default_panel": "sidebar.html"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": false
+  }
+}
