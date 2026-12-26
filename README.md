@@ -9,6 +9,11 @@
 
 ---
 
+
+https://github.com/user-attachments/assets/681bc8ad-cded-4fc4-8176-cf3fb67523b3
+
+
+
 ## Why TrailFox?
 
 Browser history should help you find a page, not make you work to find it.
